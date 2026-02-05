@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Career Guidance Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎓 Career Guidance Portal</h1>
+    <p>Select what you like most:</p>
+
+    <form id="careerForm">
+        <label>
+            <input type="radio" name="interest" value="technology"> Technology & Coding
+        </label>
+
+        <label>
+            <input type="radio" name="interest" value="management"> Management & Business
+        </label>
+
+        <label>
+            <input type="radio" name="interest" value="creative"> Design & Creativity
+        </label>
+
+        <label>
+            <input type="radio" name="interest" value="government"> Government Jobs
+        </label>
+
+        <button type="button" onclick="showCareer()">Get Career Suggestion</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
